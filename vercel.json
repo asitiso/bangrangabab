@@ -1,0 +1,6 @@
+{
+  "framework": null,
+  "buildCommand": "node build-vercel.mjs",
+  "outputDirectory": "dist",
+  "redirects": [{ "source": "/", "destination": "/adventure/index.html", "permanent": false }]
+}
